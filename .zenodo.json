@@ -1,0 +1,31 @@
+{
+  "title": "Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Preprint. Not peer reviewed. Companion code, exact-arithmetic verification routines, and manuscript source. The paper proves an infinite-family obstruction for balanced two-block Gram matrices, upper bounds strictly below the Ehlich-Wojtas bound for all exceptional orders n = 2 (mod 4) up to 100, the integer-step bound D(34) < 65 * 32^16, and exact algebraic closures of restricted Gram classes at n = 29 and n = 33.",
+  "creators": [
+    {
+      "name": "Sanchez, Bryan",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0000-6080-5407"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "publication_date": "2026-11-29",
+  "keywords": [
+    "Hadamard maximal determinant",
+    "D-optimal designs",
+    "Gram matrix realizability",
+    "Hasse-Minkowski theorem",
+    "spectral branch-and-bound",
+    "exact arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Brsanch/hadamard-maxdet",
+      "scheme": "url"
+    }
+  ]
+}

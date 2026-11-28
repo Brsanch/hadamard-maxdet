@@ -1,7 +1,7 @@
 [project]
 name = "hadamard-maxdet"
-version = "0.1.0"
-description = "Hadamard maximal determinant problem: search for {-1,+1}-matrices of maximum determinant."
+version = "1.0.2"
+description = "Algebraic Gram feasibility and spectral branch-and-bound for the Hadamard maximal determinant problem."
 authors = [{ name = "Bryan Sanchez" }]
 readme = "README.md"
 license = { text = "Apache-2.0" }
@@ -32,9 +32,6 @@ packages = ["src/hadamard_maxdet"]
 testpaths = ["tests"]
 pythonpath = ["src"]
 addopts = "-q"
-markers = [
-    "slow: tests that take more than a couple of seconds (parallel-tempering runs, etc.)",
-]
 
 [tool.ruff]
 line-length = 100

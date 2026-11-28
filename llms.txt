@@ -1,0 +1,27 @@
+# hadamard-maxdet
+
+> Preprint. Not peer reviewed.
+>
+> Companion code, exact-arithmetic verification routines and manuscript source for "Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem" (Bryan Sanchez, Independent Researcher, intended release v1.0.2).
+
+## Paper
+- [PDF](paper/hadamard_maxdet_algebraic_spectral.pdf)
+- [LaTeX source](paper/hadamard_maxdet_algebraic_spectral.tex)
+
+## Verified results
+1. Theorem 1: for every n = 4k+2 >= 10, the balanced two-block Gram matrix obtained from the extremal Ehlich-Wojtas matrix by flipping one off-diagonal +2 pair to -2 in each half is unrealizable as M M^T.
+2. Theorem 2: upper bounds strictly below the Ehlich-Wojtas bound (2n-2)(n-2)^{(n-2)/2} for all six exceptional orders n = 2 (mod 4), n <= 100, with 2n-2 not a sum of two squares (n in {22, 34, 58, 70, 78, 94}).
+3. Theorem 3: D(34) < 65 * 32^16 = 65 * 2^80.
+4. Theorem 4: exact algebraic closures of restricted Gram classes at n = 29 and n = 33, as stated in the paper.
+
+## Verification
+- `pip install -e .[dev]`
+- Theorems 1-2: `pytest tests/test_feasibility.py`
+- Theorem 4: `python scripts/verify_r1_closures.py` (about 20 seconds)
+- Theorem 3: `python scripts/prove_h34_below_65.py` (about 9 minutes)
+- Figures: `python paper/scripts/make_hadamard_figures.py`
+- Archived logs: `docs/verification_logs/`
+
+## Citation
+- [CITATION.cff](CITATION.cff)
+- [README](README.md)

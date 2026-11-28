@@ -16,7 +16,7 @@ Record values and lower-bound constructions are maintained in the Orrick–Solom
 **Preprint. Not peer reviewed.**
 
 - **Paper:** [`paper/hadamard_maxdet_algebraic_spectral.pdf`](paper/hadamard_maxdet_algebraic_spectral.pdf) ([LaTeX source](paper/hadamard_maxdet_algebraic_spectral.tex)) — *Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem* (Bryan Sanchez, ORCID [`0009-0000-6080-5407`](https://orcid.org/0009-0000-6080-5407)).
-- **Pinned release:** [`v1.0.0`](https://github.com/Brsanch/hadamard-maxdet/releases/tag/v1.0.0) (with archived execution logs in [`docs/verification_logs/`](docs/verification_logs/)).
+- **Pinned release:** [`v1.0.2`](https://github.com/Brsanch/hadamard-maxdet/releases/tag/v1.0.2) (with archived execution logs in [`docs/verification_logs/`](docs/verification_logs/)).
 
 ## Main Verified Results
 
@@ -66,15 +66,18 @@ Archived execution outputs are stored in [`docs/verification_logs/`](docs/verifi
 │   └── scripts/make_hadamard_figures.py         Figure-generation script
 ├── src/hadamard_maxdet/
 │   ├── feasibility.py                           Hasse–Minkowski, column-norm, block-Gram DFS, and r = 2 bounds
-│   ├── verifier.py                              Exact integer Bareiss determinant verifier
-│   ├── orders.py                                Small-order reference table (n <= 22 from OEIS A003432)
-│   └── ...                                      Search, switching, and construction utilities
+│   ├── generalized_ehlich.py                    Block-Gram determinant predictions used by the bounds
+│   └── verifier.py                              Exact integer Bareiss determinant verifier
 ├── scripts/
 │   ├── prove_h34_below_65.py                    End-to-end proof script for Theorem 3 (n = 34)
 │   └── verify_r1_closures.py                    End-to-end proof script for Theorem 4 (n = 29, 33)
 ├── tests/
 │   └── test_feasibility.py                      Unit tests and Theorems 1–2 verification
-└── docs/verification_logs/                      Archived execution logs
+├── docs/verification_logs/                      Archived execution logs
+├── CITATION.cff                                 Citation metadata
+├── llms.txt                                     Machine-readable summary
+├── RELEASE_NOTES.md                             Release notes
+└── SHA256SUMS                                   Pinned file hashes
 ```
 
 ## Reference Values ($n \le 22$)
@@ -124,6 +127,10 @@ Proven maximal determinants for $4 \le n \le 22$ (derived from [OEIS A003432](ht
 - Orrick, W. P., Solomon, B., Dowdeswell, R., & Smith, W. D. (2003). New lower bounds for the maximal determinant problem. arXiv:math/0304410.
 - Orrick, W. P., & Solomon, B. (2007). Large-determinant sign matrices of order $4k+1$. *Discrete Math.* 307(2), 226–236.
 - Wojtas, M. (1964). On Hadamard's inequality for the determinants of order non-divisible by 4. *Colloq. Math.* 12, 73–83.
+
+## Citation
+
+Please cite the preprint using [CITATION.cff](CITATION.cff).
 
 ## License
 

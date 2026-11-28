@@ -416,57 +416,6 @@ def enumerate_feasible_targets(
     return out
 
 
-def construct_from_partition_general(
-    n: int,
-    partition: Sequence[int],
-    intra: int,
-    cross: int,
-    *,
-    iterations: int = 200_000,
-    seed: int | None = None,
-    t_start: float = 4.0,
-    t_end: float = 0.05,
-    wall_time_budget: float | None = None,
-):
-    """Construction attempt for a generalised (intra, cross, partition) target.
-
-    Generalises :func:`hadamard_maxdet.orrick_hunt.construct_from_partition`
-    to arbitrary integer ``intra`` / ``cross`` Gram values (not just the
-    ``(+3, -1)`` Ehlich/Wojtas regime). SA on ``±1 → ||G(M) - G_target||_F^2``.
-
-    Returns the same :class:`hadamard_maxdet.orrick_hunt.ConstructionResult`
-    type for downstream uniformity.
-    """
-    # Local import to avoid circular dependency.
-    from hadamard_maxdet.orrick_hunt import (
-        ConstructionResult,
-        EhlichPartition,
-        construct_from_partition,
-    )
-
-    sizes_sorted = tuple(sorted(partition))
-    if len(sizes_sorted) != 4:
-        raise ValueError(
-            "construct_from_partition_general currently requires a 4-part partition"
-        )
-    pred = predicted_block_det(n, sizes_sorted, intra, cross)
-    ep = EhlichPartition(
-        sizes=sizes_sorted,
-        intra_value=int(intra),
-        cross_value=int(cross),
-        n=n,
-        predicted_abs_det=pred,
-    )
-    return construct_from_partition(
-        ep,
-        iterations=iterations,
-        seed=seed,
-        t_start=t_start,
-        t_end=t_end,
-        wall_time_budget=wall_time_budget,
-    )
-
-
 # ---------------------------------------------------------------------------
 # Algebraic Gram feasibility: perfect-square det, Hasse-Minkowski, and
 # rigorous block-Gram enumeration for n ≡ 1 (mod 4)
