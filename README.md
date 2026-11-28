@@ -13,6 +13,8 @@ Record values and lower-bound constructions are maintained in the Orrick–Solom
 
 ## Manuscript
 
+**Preprint. Not peer reviewed.**
+
 - **Paper:** [`paper/hadamard_maxdet_algebraic_spectral.pdf`](paper/hadamard_maxdet_algebraic_spectral.pdf) ([LaTeX source](paper/hadamard_maxdet_algebraic_spectral.tex)) — *Algebraic Gram Feasibility and Spectral Branch-and-Bound for the Hadamard Maximal Determinant Problem* (Bryan Sanchez, ORCID [`0009-0000-6080-5407`](https://orcid.org/0009-0000-6080-5407)).
 - **Pinned release:** [`v1.0.0`](https://github.com/Brsanch/hadamard-maxdet/releases/tag/v1.0.0) (with archived execution logs in [`docs/verification_logs/`](docs/verification_logs/)).
 
